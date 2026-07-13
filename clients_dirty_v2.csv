@@ -1,0 +1,74 @@
+id,nom,prenom,age,date_naissance,sexe,ville,telephone,salaire,departement,statut
+1,DIABATÉ,Moussa,47,17-11-79,,San-Pédro,?,490 539 FCFA,Marketing,Actif
+2,camara,Serge,24,23-02-02,f,abidjan ,39-35-76-73,110387,RH,
+3,  Fofana  ,Chantal,null,14/02/1981,H, Bouake,+225 41 33 41 40 29,686371,Informatique ,actif
+4,diabaté,Mariam,-41,1985-04-02,F, Bouake,+225 85 15 60 12 48,324118,Informatique,Inactif
+5,  Fofana  ,Jean,-29,21-05-97,H,daloa ,+225 41 60 60 73 20,501 154 FCFA,Marketing,Inactif
+6,kouassi,Nadège,150,3/12/2003,M, Bouake,+225 51 76 29 67 94,419040.0,Marketing,
+7,Assi,Yao,49,1977-10-17,f,San-Pédro,74-27-77-74,96860.0,informatique,Actif
+8,Tra,Serge,27,11/10/1999,M,daloa ,N/A,893735.0,RH,
+9,Kone,Fresnel,150,27/4/1995,f,bouaké,039958985,251 640 FCFA,Marketing,
+10,  Ouattara  ,Nadège,50,na,m,ABIDJAN,-,-360871,Informatique,Actif
+11,FOFANA,Mariam,22,2004-08-01,H,San-Pédro,N/A,742352.0,RH,Actif
+12,N'Guessan,Fatou,NA,09-04-85,H, Bouake,+225 59 69 14 11 61,-537732,Finance,
+13,Konaté,Ibrahim,-45,1981-05-25,Homme,Abidjann,,705 084 FCFA,informatique,Inactif
+14,N'GUESSAN,Nadège,-31,09-12-95,Homme,San-Pédro,+225 67 10 43 56 52,-653648,Finance,
+15,kone,Mariam,48,07-11-78,H,Abidjann,017927663,623 814 FCFA,Informatique ,actif
+16,Traoré,Chantal,27,12/2/1999,M,ABIDJAN,+225 72 22 72 98 33,-701338,Finance,Actif
+17,Coulibaly,Nadège,39,09-12-87,f,Abidjan,36-10-65-30,"174883,00",Finance,INACTIF
+18,assi,Moussa,-46,14-12-80,m,Abidjann,059594334,-198331,informatique,
+19,bakayoko,Chantal,24,2002-08-15, ,daloa ,inconnu,754147,inconnu,
+20,  Yeo  ,Serge,46,1980-08-15,Homme,daloa ,41-51-87-76,327687,informatique,actif
+21,SANOGO,Chantal,27,05-06-99,,Korhogo,+225 21 44 70 99 95,846 676 FCFA,Informatique ,actif
+22,n'guessan,Aminata,47,1979-07-02,,Yamoussoukro,+225 95 58 57 52 66,83 010 FCFA,informatique,actif
+23,Bakayoko,Marie,26,NA,Femme,bouaké,37-13-42-37,332223,RH,
+24,  N'Guessan  ,Jean,40,09/09/1986,F,daloa ,062596326,"493767,00",informatique,INACTIF
+25,Fofana,Aïcha,38,1988-07-22,,ABIDJAN,023155132,463078,Marketing,INACTIF
+26,Ouattara,Aminata,na,21/11/1997,F,bouaké,+225 91 21 90 90 46,"219097,00",Informatique,
+27,  Tra  ,Nadège,na,1992-05-05,M,Yamoussoukro,035408156,232752,RH,Inactif
+28,  Fofana  ,Souleymane,-22,28/09/2004,M,abidjan ,+225 26 39 82 14 92,null,Marketing,
+29,Kone,Adjoua,45,03/04/1981, ,Abidjann,+225 44 53 17 73 45,457639.0,Marketing,
+30,Koffi,Souleymane,35,8/8/1991,m,Daloa,+225 91 27 61 54 16,NA,RH,
+31,KOFFI,Fatou,NULL,14/11/1991,Femme,Korhogo,045144951,511 814 FCFA,Marketing,Actif
+32,TRA,Chantal,,?,F,Daloa,+225 98 43 16 44 91,537234.0,Informatique,Inactif
+33,KONATÉ,Aminata,150,13-10-93,Femme,Yamoussoukro,+225 80 18 82 17 89,793 451 FCFA,RH,
+34,Bakayoko,Yao,null,6/3/2000,M,ABIDJAN,74-67-81-13,?,Informatique,Actif
+35,yao,Mariam,29,24/01/1997,Homme,-,+225 44 65 75 50 34,,informatique,actif
+36,Yao,Bakary,45,?,Femme,Bouaké,57-15-47-39,278 781 FCFA,Marketing,Actif
+37,Traoré,Yao,27,10/04/1999,Femme,Abidjan,048934871,308 733 FCFA,RH,
+38,Diabaté,Serge,na,16-05-75,m,San-Pédro,+225 89 88 10 71 93,754373,Informatique,actif
+39,OUATTARA,Awa,25,19/11/2001,Femme,Abidjann,018666324,inconnu,,
+40,  Camara  ,Marie,41,1985-10-17,Femme,bouaké,27-63-25-60,"156070,00",Finance,
+41,Ouattara,Moussa,23,2003-09-03,f,Abidjan,+225 97 46 15 88 90,161235.0,Marketing,Inactif
+42,yeo,Marie,38,12/09/1988,f,bouaké,+225 60 23 71 91 61,150 619 FCFA,informatique,INACTIF
+43,Sanogo,Aïcha,49,03-05-77,m,abidjan ,084238442,853135,informatique,INACTIF
+67,Diabaté,Kouassi,30,14-04-96,Femme,Bouaké,22-60-72-30,-314579,RH,Inactif
+45,Konaté,Moussa,32,02-03-94,Homme,na,+225 12 42 14 11 12,na,Finance,
+46,Coulibaly,Serge,32,11/03/1994, ,null,+225 69 69 25 80 35,170024,Marketing,
+47,Konaté,Aïcha,35,4/5/1991,f,,+225 52 10 51 53 60,285 249 FCFA,RH,INACTIF
+48,Kone,Fatou,45,NULL,Homme,bouaké,067109648,"200956,00",na,
+49,Sanogo,Fresnel,-29,28/01/1997,F,Abidjann,+225 30 54 28 99 13,225 125 FCFA,RH,
+50,Diabaté,Bakary,49,4/11/1977,Homme,daloa ,,567 958 FCFA,Informatique,INACTIF
+51,Ouattara,Marie,150,,f,abidjan ,NA,168166,Finance,INACTIF
+52,DIABATÉ,Mariam,-,1996-09-09,m,Bouaké,079998559,"636393,00",Finance,Inactif
+53,Coulibaly,Awa,31,1995-05-13,,Abidjan,?,"654394,00",Marketing,
+54,  Fofana  ,Chantal,null,14/02/1981,H, Bouake,+225 41 33 41 40 29,686371,Informatique ,actif
+55,Ouattara,Fatou,29,15/03/1997,,Yamoussoukro,099268678,80 418 FCFA,Informatique ,Actif
+56,N'GUESSAN,Souleymane,39,12/10/1987,Homme,abidjan ,+225 46 30 76 31 18,594 336 FCFA,Finance,
+57,Bamba,Aminata,null,12-09-88,Homme,,+225 89 70 30 27 11,-335420,Informatique ,Actif
+58,Ouattara,Konan,33,12-03-93,m,daloa ,14-38-29-47,533229.0,Informatique ,actif
+53,Konaté,Nadège,23,01/08/2003,m,Abidjan,+225 52 88 15 43 98,369019,Informatique,actif
+60,Diarra,Kouassi,32,07/10/1994,Femme,bouaké,+225 53 28 15 36 42,847 797 FCFA,informatique,Actif
+61,OUATTARA,Marie,150,24/1/1984,, Bouake,+225 48 98 29 87 40,415071,Marketing,actif
+62,Bakayoko,Yao,null,6/3/2000,M,ABIDJAN,74-67-81-13,?,Informatique,Actif
+63,Ouattara,Awa,42,22-03-84,,Yamoussoukro,+225 43 88 74 40 50,288605,Informatique ,INACTIF
+64,TRAORÉ,Moussa,49,17/08/1977,Homme,daloa ,+225 18 88 98 24 34,595 763 FCFA,Marketing,Actif
+65,Kone,Serge,46,06-07-80,F,Abidjann,+225 78 90 60 57 43,466866,Informatique ,INACTIF
+66,  Tra  ,Rokia,-26,2000-11-13, ,daloa ,+225 70 63 53 46 48,854630,Marketing,
+67,Ouattara,Aminata,-41,13/03/1985,f,inconnu,+225 82 25 38 90 90,144867.0,RH,INACTIF
+68,assi,Adjoua,50,17/07/1976,,daloa ,058047636,341366,Informatique,
+69,Coulibaly,Awa,31,1995-05-13,,Abidjan,?,"654394,00",Marketing,
+70,  Yao  ,Kouassi,22,4/4/2004, ,Bouaké,?,null,Finance,
+71,Fofana,Konan,34,1992-07-25,m,Yamoussoukro,46-87-19-25,"252975,00",Informatique ,Actif
+72,  Assi  ,Fresnel,50,1976-01-18, ,inconnu,073929964,"146864,00",Informatique ,Inactif
+73,  Kouassi  ,Aminata,29,10/11/1997,f,Daloa,+225 60 35 10 47 74,599 774 FCFA,Informatique,actif
